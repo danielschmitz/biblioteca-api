@@ -1,0 +1,290 @@
+{
+  "livros": [
+    {
+      "id": 1,
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "isbn": "9788544001820",
+      "anoPublicacao": 1899,
+      "editora": "Editora Garnier",
+      "genero": "Romance",
+      "paginas": 256,
+      "idioma": "Português",
+      "sinopse": "A obra narra o ciúme de Bentinho, que acredita ter sido traído por sua esposa Capitu com seu melhor amigo.",
+      "capa": "https://exemplo.com/capas/dom_casmurro.jpg",
+      "ativo": true,
+      "disponivel": true,
+      "createdAt": "2023-10-15T10:00:00Z",
+      "updatedAt": "2023-10-15T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "isbn": "9788522106161",
+      "anoPublicacao": 1949,
+      "editora": "Companhia Editora Nacional",
+      "genero": "Ficção Distópica",
+      "paginas": 416,
+      "idioma": "Português",
+      "sinopse": "Uma das obras mais influentes do século XX, que retrata um regime político totalitário e vigilante.",
+      "capa": "https://exemplo.com/capas/1984.jpg",
+      "ativo": true,
+      "disponivel": false,
+      "createdAt": "2023-10-15T10:00:00Z",
+      "updatedAt": "2023-10-18T14:30:00Z"
+    },
+    {
+      "id": 3,
+      "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+      "autor": "J.R.R. Tolkien",
+      "isbn": "9788533613379",
+      "anoPublicacao": 1954,
+      "editora": "Martins Fontes",
+      "genero": "Fantasia",
+      "paginas": 576,
+      "idioma": "Português",
+      "sinopse": "A jornada de Frodo Bolseiro para destruir o Um Anel e salvar a Terra Média.",
+      "capa": "https://exemplo.com/capas/senhor_aneis_1.jpg",
+      "ativo": true,
+      "disponivel": true,
+      "createdAt": "2023-10-15T10:00:00Z",
+      "updatedAt": "2023-10-15T10:00:00Z"
+    },
+    {
+      "id": 4,
+      "titulo": "Harry Potter e a Pedra Filosofal",
+      "autor": "J.K. Rowling",
+      "isbn": "9788532511010",
+      "anoPublicacao": 1997,
+      "editora": "Rocco",
+      "genero": "Fantasia",
+      "paginas": 264,
+      "idioma": "Português",
+      "sinopse": "O primeiro ano de Harry Potter em Hogwarts, onde descobre ser um bruxo.",
+      "capa": "https://exemplo.com/capas/harry_potter_1.jpg",
+      "ativo": true,
+      "disponivel": true,
+      "createdAt": "2023-10-15T10:00:00Z",
+      "updatedAt": "2023-10-15T10:00:00Z"
+    },
+    {
+      "id": 5,
+      "titulo": "A Moreninha",
+      "autor": "Joaquim Manuel de Macedo",
+      "isbn": "9788572329872",
+      "anoPublicacao": 1844,
+      "editora": "Ática",
+      "genero": "Romance",
+      "paginas": 224,
+      "idioma": "Português",
+      "sinopse": "Considerado o primeiro romance verdadeiramente representativo da literatura brasileira.",
+      "capa": "https://exemplo.com/capas/moreninha.jpg",
+      "ativo": true,
+      "disponivel": true,
+      "createdAt": "2023-10-15T10:00:00Z",
+      "updatedAt": "2023-10-15T10:00:00Z"
+    }
+  ],
+  "autores": [
+    {
+      "id": 1,
+      "nome": "Machado de Assis",
+      "dataNascimento": "1839-06-21",
+      "dataFalecimento": "1908-09-29",
+      "nacionalidade": "Brasileiro",
+      "biografia": "Joaquim Maria Machado de Assis foi um escritor brasileiro, considerado o maior nome da literatura nacional.",
+      "foto": "https://exemplo.com/autores/machado_assis.jpg"
+    },
+    {
+      "id": 2,
+      "nome": "George Orwell",
+      "dataNascimento": "1903-06-25",
+      "dataFalecimento": "1950-01-21",
+      "nacionalidade": "Britânico",
+      "biografia": "Eric Arthur Blair, conhecido pelo pseudônimo George Orwell, foi um escritor e jornalista inglês.",
+      "foto": "https://exemplo.com/autores/george_orwell.jpg"
+    },
+    {
+      "id": 3,
+      "nome": "J.R.R. Tolkien",
+      "dataNascimento": "1892-01-03",
+      "dataFalecimento": "1973-09-02",
+      "nacionalidade": "Britânico",
+      "biografia": "John Ronald Reuel Tolkien foi um escritor, professor e filólogo britânico, autor de O Hobbit e O Senhor dos Anéis.",
+      "foto": "https://exemplo.com/autores/tolkien.jpg"
+    },
+    {
+      "id": 4,
+      "nome": "J.K. Rowling",
+      "dataNascimento": "1965-07-31",
+      "dataFalecimento": null,
+      "nacionalidade": "Britânica",
+      "biografia": "Joanne Rowling, mais conhecida como J. K. Rowling, é uma escritora, roteirista e produtor cinematográfica britânica.",
+      "foto": "https://exemplo.com/autores/jk_rowling.jpg"
+    },
+    {
+      "id": 5,
+      "nome": "Joaquim Manuel de Macedo",
+      "dataNascimento": "1820-06-24",
+      "dataFalecimento": "1882-04-11",
+      "nacionalidade": "Brasileiro",
+      "biografia": "Joaquim Manuel de Macedo foi um escritor brasileiro, médico, professor, jornalista, dramaturgo e político.",
+      "foto": "https://exemplo.com/autores/macedo.jpg"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Ana Silva",
+      "email": "ana.silva@email.com",
+      "telefone": "(11) 99999-1234",
+      "endereco": "Rua das Flores, 123 - São Paulo/SP",
+      "dataNascimento": "1990-05-15",
+      "dataCadastro": "2023-01-10T09:30:00Z",
+      "ativo": true,
+      "tipo": "Comum"
+    },
+    {
+      "id": 2,
+      "nome": "Carlos Oliveira",
+      "email": "carlos.oliveira@email.com",
+      "telefone": "(11) 98888-5678",
+      "endereco": "Av. Paulista, 456 - São Paulo/SP",
+      "dataNascimento": "1985-08-22",
+      "dataCadastro": "2022-11-05T14:20:00Z",
+      "ativo": true,
+      "tipo": "Estudante"
+    },
+    {
+      "id": 3,
+      "nome": "Mariana Santos",
+      "email": "mariana.santos@email.com",
+      "telefone": "(11) 97777-9012",
+      "endereco": "Rua Augusta, 789 - São Paulo/SP",
+      "dataNascimento": "1995-12-03",
+      "dataCadastro": "2023-03-18T11:45:00Z",
+      "ativo": true,
+      "tipo": "Professor"
+    },
+    {
+      "id": 4,
+      "nome": "Pedro Almeida",
+      "email": "pedro.almeida@email.com",
+      "telefone": "(11) 96666-3456",
+      "endereco": "Rua Consolação, 101 - São Paulo/SP",
+      "dataNascimento": "1988-07-30",
+      "dataCadastro": "2022-09-22T16:10:00Z",
+      "ativo": false,
+      "tipo": "Comum"
+    }
+  ],
+  "emprestimos": [
+    {
+      "id": 1,
+      "livroId": 2,
+      "usuarioId": 1,
+      "dataEmprestimo": "2023-10-10T09:00:00Z",
+      "dataPrevistaDevolucao": "2023-10-24T09:00:00Z",
+      "dataDevolucao": null,
+      "status": "Emprestado",
+      "multa": 0,
+      "observacoes": "Renovação permitida"
+    },
+    {
+      "id": 2,
+      "livroId": 3,
+      "usuarioId": 2,
+      "dataEmprestimo": "2023-10-05T14:30:00Z",
+      "dataPrevistaDevolucao": "2023-10-19T14:30:00Z",
+      "dataDevolucao": "2023-10-18T10:15:00Z",
+      "status": "Devolvido",
+      "multa": 0,
+      "observacoes": "Livro em perfeito estado"
+    },
+    {
+      "id": 3,
+      "livroId": 1,
+      "usuarioId": 3,
+      "dataEmprestimo": "2023-10-15T11:20:00Z",
+      "dataPrevistaDevolucao": "2023-10-29T11:20:00Z",
+      "dataDevolucao": null,
+      "status": "Emprestado",
+      "multa": 0,
+      "observacoes": "Solicitou renovação por mais 7 dias"
+    }
+  ],
+  "reservas": [
+    {
+      "id": 1,
+      "livroId": 2,
+      "usuarioId": 3,
+      "dataReserva": "2023-10-12T15:45:00Z",
+      "dataExpiracao": "2023-10-19T15:45:00Z",
+      "status": "Ativa",
+      "prioridade": 1
+    },
+    {
+      "id": 2,
+      "livroId": 4,
+      "usuarioId": 2,
+      "dataReserva": "2023-10-08T10:20:00Z",
+      "dataExpiracao": "2023-10-15T10:20:00Z",
+      "status": "Expirada",
+      "prioridade": 1
+    }
+  ],
+  "editoras": [
+    {
+      "id": 1,
+      "nome": "Companhia das Letras",
+      "endereco": "Rua Bandeira Paulista, 702 - São Paulo/SP",
+      "telefone": "(11) 3707-3500",
+      "email": "contato@companhiadasletras.com.br",
+      "site": "https://www.companhiadasletras.com.br"
+    },
+    {
+      "id": 2,
+      "nome": "Editora Abril",
+      "endereco": "Av. das Nações Unidas, 7221 - São Paulo/SP",
+      "telefone": "(11) 3037-2000",
+      "email": "atendimento@abril.com.br",
+      "site": "https://www.editoraabril.com.br"
+    },
+    {
+      "id": 3,
+      "nome": "Editora Rocco",
+      "endereco": "Rua do Russell, 804 - Rio de Janeiro/RJ",
+      "telefone": "(21) 3525-2000",
+      "email": "rocco@rocco.com.br",
+      "site": "https://www.rocco.com.br"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Romance",
+      "descricao": "Obras de ficção narrativa com enredos centrados em relacionamentos e experiências emocionais"
+    },
+    {
+      "id": 2,
+      "nome": "Ficção Científica",
+      "descricao": "Obras que exploram conceitos futurísticos, avanços tecnológicos e viagens espaciais"
+    },
+    {
+      "id": 3,
+      "nome": "Fantasia",
+      "descricao": "Obras com elementos mágicos, mundos imaginários e criaturas fantásticas"
+    },
+    {
+      "id": 4,
+      "nome": "Não Ficção",
+      "descricao": "Obras baseadas em fatos reais, incluindo biografias, história e ciência"
+    },
+    {
+      "id": 5,
+      "nome": "Poesia",
+      "descricao": "Obras literárias que utilizam linguagem ritmada e estética para expressar ideias e emoções"
+    }
+  ]
+}
