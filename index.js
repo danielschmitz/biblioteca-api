@@ -8,6 +8,11 @@ const middlewares = jsonServer.defaults();
 server.use(middlewares);
 server.use(jsonServer.bodyParser);
 
+// Middleware de delay fixo de 1.5 segundos
+server.use((req, res, next) => {
+  setTimeout(next, 1500);
+});
+
 // Middleware personalizado para logs
 server.use((req, res, next) => {
   console.log(`${new Date().toISOString()} - ${req.method} ${req.url}`);
